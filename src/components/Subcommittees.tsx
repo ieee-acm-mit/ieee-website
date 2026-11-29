@@ -11,14 +11,14 @@ const subcomList = [
                   publish, present and discuss their solutions, research or
                   case studies to advance technology.`
   },
-  {
-    name: 'Voltage',
-    link: 'https://voltage.scripts.mit.edu/voltage/index.html',
-    photo: '/images/subcomm/voltage.png',
-    description: `Voltage organizes events for the undergraduate EE community
-                  that allow students, faculty, alumni, and industry to interact.`
-    /* We aim to make being 6-1 more than a major, but a community. */
-  },
+  // {
+  //   name: 'Voltage',
+  //   link: 'https://voltage.scripts.mit.edu/voltage/index.html',
+  //   photo: '/images/subcomm/voltage.png',
+  //   description: `Voltage organizes events for the undergraduate EE community
+  //                 that allow students, faculty, alumni, and industry to interact.`
+  //   /* We aim to make being 6-1 more than a major, but a community. */
+  // },
   {
     name: 'Women in EECS',
     link: 'http://womenineecs.mit.edu/',
