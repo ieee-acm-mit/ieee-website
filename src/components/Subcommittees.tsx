@@ -33,8 +33,7 @@ const Subcommittees = () => (
   <div className="content-section">
     <h2>Our Subcommittees</h2>
 
-    <div className="row">
-
+    <div className="row justify-content-center">
       {subcomList.map((subcom) => (
         <div className="portfolio-item col-md-4 col-sm-6">
           <div className="portfolio-thumb">

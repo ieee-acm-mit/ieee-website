@@ -1,6 +1,7 @@
 import React from 'react';
 import EventsShowcase from '../components/EventShowcase';
 import Subcommittees from '../components/Subcommittees';
+import Sponsors from '../components/Sponsors';
 
 
 const AboutPage: React.FC = () => {
@@ -43,6 +44,7 @@ const AboutPage: React.FC = () => {
 
     <div className="content-section" style={{ maxWidth: '840px' }}>
       <Subcommittees />
+      <Sponsors />
     </div>
   </>;
 };
