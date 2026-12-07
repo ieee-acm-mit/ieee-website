@@ -1,0 +1,95 @@
+/* Inherits the site's fonts. Change --about-header-bg to recolor the header. */
+.about-header {
+  --about-header-bg: #a31f34;
+  background: var(--about-header-bg);
+  color: #fff;
+  padding: 4.5rem 1.5rem 4rem;
+  text-align: center;
+}
+/* 
+.about-inner {
+  max-width: 760px;
+  margin: 0 auto;
+} */
+
+.about-header .about-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+.about,
+.about .about-inner {
+    text-align: left;
+}
+
+.about .about-inner {
+    max-width: 760px;
+    margin: 0;
+}
+
+.about-header h1 {
+  margin: 0;
+  color: inherit;
+  font-size: clamp(2.25rem, 5vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.about-header p {
+  margin: 0.6rem 0 0;
+  font-size: 1.2rem;
+  opacity: 0.85;
+}
+
+.about {
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+  line-height: 1.75;
+}
+
+.about p {
+  margin: 0 0 1.25rem;
+}
+
+.about .about-lead {
+  font-size: 1.3rem;
+  line-height: 1.55;
+}
+
+.about-events {
+  margin-top: 2.5rem;
+  padding: 1.75rem 2rem;
+  background: #f6f6f6;
+  border-radius: 8px;
+}
+
+.about-events p {
+  margin-bottom: 1rem;
+}
+
+.about-events ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-events li {
+  padding: 0.7rem 0 0.7rem 1rem;
+  border-left: 3px solid #a31f34;
+  margin-bottom: 0.6rem;
+  background: #fff;
+}
+.about-events li:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 560px) {
+  .about-header {
+    padding: 3rem 1.25rem 2.5rem;
+  }
+  .about-events {
+    padding: 1.25rem;
+  }
+}

@@ -3,7 +3,7 @@ import '../css/portfolio.css';
 import IEEELogo from '/images/newsletter/empty-ieee-logo.png';
 import oct25 from '/newsletter/newsletter-october-25.html?url';
 import nov25 from '/newsletter/newsletter-november-25.html?url';
-import nov26 from '/newsletter/newsletter-november-26.html?url';
+import nov26 from '/newsletter/newsletter-sepoct-26.html?url';
 
 
 const newslettersList = [
@@ -17,7 +17,7 @@ const newslettersList = [
     month: 'November', year: '2025', path: nov25,
   },
   {
-    month: 'November', year: '2026', path: nov26,
+    month: 'Sep & Oct', year: '2026', path: nov26,
   }
 ]
 
