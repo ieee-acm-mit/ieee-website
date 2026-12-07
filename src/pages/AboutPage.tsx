@@ -8,7 +8,7 @@ import './AboutPage.css'
 const EVENTS = [
   "Discover Course 6",
   "Study Breaks and Game Nights",
-  "Fireside Chats with Professors",
+  "Faculty Dinners",
   "Tech Talks with Industry Professionals"
 ]
 
